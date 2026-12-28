@@ -1,0 +1,30 @@
+date,value,series
+2020-2024,45000.0,Income entered
+2020-2024,7700.9,Income and payroll taxes
+2020-2024,37299.1,Income after taxes
+2020-2024,932.5,Rent ceiling per month
+2020-2024,61.4,Percent of rentals within reach
+2020-2024,0,$0 to $99 a month
+2020-2024,12,$100 to $149 a month
+2020-2024,45,$150 to $199 a month
+2020-2024,33,$200 to $249 a month
+2020-2024,93,$250 to $299 a month
+2020-2024,33,$300 to $349 a month
+2020-2024,96,$350 to $399 a month
+2020-2024,250,$400 to $449 a month
+2020-2024,101,$450 to $499 a month
+2020-2024,170,$500 to $549 a month
+2020-2024,221,$550 to $599 a month
+2020-2024,296,$600 to $649 a month
+2020-2024,214,$650 to $699 a month
+2020-2024,314,$700 to $749 a month
+2020-2024,309,$750 to $799 a month
+2020-2024,547,$800 to $899 a month
+2020-2024,453,$900 to $999 a month
+2020-2024,888,"$1,000 to $1,249 a month"
+2020-2024,248,"$1,250 to $1,499 a month"
+2020-2024,212,"$1,500 to $1,999 a month"
+2020-2024,43,"$2,000 to $2,499 a month"
+2020-2024,112,"$2,500 to $2,999 a month"
+2020-2024,0,"$3,000 to $3,499 a month"
+2020-2024,0,"$3,500 or more a month"

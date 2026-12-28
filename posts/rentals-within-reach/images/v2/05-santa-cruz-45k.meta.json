@@ -1,0 +1,11 @@
+{
+  "title": "Santa Cruz County, Arizona, on a $45,000 income",
+  "caption": "30% of after-tax income, taxed as single with no children. 58% of rentals are in rent groups fully under the ceiling, and 68% counting the group the ceiling falls in. 61% is our estimate between them.",
+  "source": "U.S. Census Bureau, American Community Survey 5-year estimates; NBER TAXSIM; Social Security Administration",
+  "source_ids": [],
+  "alt": "Table and bar chart for Santa Cruz County, Arizona, 2020-2024, on a $45,000 income: $7,701 in income and payroll taxes, $37,299 after taxes, a rent ceiling of $932 a month, and 61% of rentals priced within reach. In the bar chart of rentals by monthly rent, most bars are blue and to the left of the ceiling line.",
+  "width": "column",
+  "data_through": "2024-12-31",
+  "cadence": "5-year periods",
+  "method_link": "https://github.com/Data4ThePeople/AffordableHousing/blob/main/DATASETS.md"
+}

@@ -125,3 +125,4 @@ None.
 - 2026-10-08 Step 2g: a static picture of the live tool added after body part one (Eric), so the email has two images besides the hero.
 - 2026-10-08 Step 2g approved by Eric. Every step through 2g is confirmed: the post is complete. Eric asked for social media posts next, outside the seven steps.
 - 2026-10-08 Social posts for X and LinkedIn accepted by Eric (posts/rentals-within-reach/SOCIAL.md). Eric declared the piece done. Left for Eric: tags, author and publishing in Prismic; posting the email and social copy.
+- 2026-12-28 Redesign: rentals-within-reach moved to the new site design (5 pictures, new cover, titles, captions and alt text). Later edits on the live page were copied into POST.md first. Pushed to Prismic as a draft in the Migration Release; Eric publishes it. New pictures are in images/v2/.

@@ -4,8 +4,8 @@ subtitle: "A free map of every U.S. county shows how many rentals a household ca
 slug: rentals-within-reach
 date: 2026-10-08
 section: Data 4 Thought, Visualization
-hero: images/rentals-within-reach-hero-1680x1080.png
-hero_alt: "Dark map of the United States with one bubble per county, sized by its number of rentals and colored by the share the median renter household can afford in 2020-2024. Most large bubbles, including Los Angeles, Phoenix, Houston, South Florida, Chicago and the Northeast, are dark red or red, meaning under 40% within reach. Smaller yellow and orange bubbles dot the Midwest. Text: Rentals Within Reach. In 1,960 of 3,141 counties the median renter household can afford fewer than half the rentals."
+hero: images/v2/rentals-within-reach-hero-1680x1080.png
+hero_alt: "Interactive map: Rentals Within Reach. Every U.S. county, 2005-2009 to 2020-2024. Beside the words, a map of the United States with one bubble per county, sized by its number of rentals and colored by the share the median renter household can afford in 2020-2024. Most large bubbles, including Los Angeles, Phoenix, Houston, South Florida, Chicago and the Northeast, are orange, meaning under 40% within reach. Small blue bubbles, half or more within reach, dot the Midwest."
 meta_title: "Rent Affordability by County: Free Map, 2005 to 2024"
 description: "Free interactive map of every U.S. county: the share of rentals a household can afford at 30% of income, 2005-2009 to 2020-2024. Enter your own income."
 keywords: rent affordability by county, how much rent can I afford by county, affordable rentals map, rent affordability map, median renter income by county, share of rentals I can afford, rental housing affordability data, rent vs income by county
@@ -80,30 +80,40 @@ There are so many stories we want to tell from this visualization. And we will t
 
 You live in Arizona and just graduated with your bachelor’s degree in education and are ready to go teach at an elementary school in Phoenix. But you need a place to live, and one that ideally you can pay for on 30% of what is left of your $53,000 salary after taxes. Your friend tells you about this neat new free tool at Data 4 The People, so you head over to the site, choose Arizona from the dropdown, plug your salary in (note: we have no access to any user-entered data! It all lives in your browser), set “Taxed as” to single and study the data.
 
-![Dark map of Arizona counties as bubbles sized by number of rentals and colored by the share a $53,000 income can afford in 2020-2024 at 30% of after-tax income. Maricopa County, outlined, is the largest bubble and is dark red, meaning under 30% within reach. Pima County is red. Smaller counties range from orange and yellow to light green.](images/01-arizona-map-53k.png)
-*Arizona counties on a $53,000 income, 2020-2024, at 30% of after-tax income for a single person. Maricopa County is outlined.*
+#### Arizona rentals within reach on a $53,000 income
+
+![Map of Arizona counties as bubbles sized by number of rentals and colored by the share a $53,000 income can afford in 2020-2024 at 30% of after-tax income. Maricopa County, outlined, is the largest bubble and is dark orange, meaning under 30% within reach. Pima County is a lighter orange, 30% to 40%. Smaller counties range from dark orange to dark blue.](images/v2/01-arizona-map-53k.png)
+*Arizona counties on a $53,000 income, 2020-2024, at 30% of after-tax income for a single person. Maricopa County is outlined. Orange: fewer than half the rentals are within reach. Blue: half or more.*
 
 You find out that of the 583,955 rental units in Maricopa County, you can afford just 14% at 30% of your post-tax income.
 
-![Bar chart of Maricopa County rentals by monthly gross rent, 2020-2024. A dashed line marks a $1,087 monthly ceiling. Only the short bars to the left of the line are green; the tallest bars, between about $1,250 and $2,500 a month, are gray and to the right of the line. 14% of 583,955 rentals fall under the ceiling.](images/02-maricopa-rents-by-price.png)
-*Maricopa County rentals by monthly rent. The dashed line is the $1,087 a month this income supports.*
+#### 14% of Maricopa County rentals are under the ceiling
+
+![Bar chart of Maricopa County rentals by monthly gross rent, 2020-2024. A dashed line marks a $1,087 monthly ceiling. Only the short bars to the left of the line are blue. The tallest bars, between about $1,250 and $2,500 a month, are gray and to the right of the line. 14% of 583,955 rentals fall under the ceiling.](images/v2/02-maricopa-rents-by-price.png)
+*Maricopa County rentals by monthly rent. The dashed line is the $1,087 a month this income supports. The bars are the Census Bureau’s rent groups, which are wider at higher rents.*
 
 But it gets worse. You scroll down the right panel and learn that over the past 15 years the units that you could have afforded on this salary, adjusted for inflation, have declined 32%, despite overall units increasing by 39%! So, overall rental units are way up in your county…just not ones you can afford.
 
-![Two columns for Maricopa County, 2005-2009 to 2020-2024. All rentals rose by 162,376, or 39%, from 421,579 to 583,955. Rentals priced within reach of a $53,000 income, held in 2024 dollars, fell by 39,384, or 32%, from 121,440 to 82,056.](images/03-maricopa-change-in-rentals.png)
-*From 2005-2009 to 2020-2024, Maricopa County added 162,376 rentals. The number priced within reach of this income fell by 39,384.*
+#### Maricopa County: more rentals, fewer within reach
+
+![Two columns for Maricopa County, 2005-2009 to 2020-2024. All rentals, in gray, rose by 162,376, or 39%, from 421,579 to 583,955. Rentals priced within reach of a $53,000 income, in blue, held in 2024 dollars, fell by 39,384, or 32%, from 121,440 to 82,056.](images/v2/03-maricopa-change-in-rentals.png)
+*From 2005-2009 to 2020-2024, Maricopa County added 162,376 rentals. The number priced within reach of this income fell by 39,384. All rentals went from 421,579 to 583,955, and those within reach went from 121,440 to 82,056.*
 
 ### The choices from here
 
 And so what do you do? Do you decide to shell out 50% of your income for a fancy Phoenix rental? If so, now you can afford 57% of all units… but how is that going to set you up for the future?
 
-![The same dark map of Arizona counties with the share of income for rent raised to 50%. Maricopa County's bubble changes from dark red to yellow, meaning between 50% and 65% of rentals are within reach, and most other Arizona counties turn light green or dark green.](images/04-arizona-map-53k-at-50-percent.png)
-*The same income at 50% of after-tax pay. The ceiling rises to $1,811 a month.*
+#### Arizona: the same income, spending 50% on rent
+
+![The same map of Arizona counties with the share of income for rent raised to 50%. Maricopa County’s bubble changes from dark orange to light blue, meaning between 50% and 65% of rentals are within reach, and most other Arizona counties turn a darker blue.](images/v2/04-arizona-map-53k-at-50-percent.png)
+*The same income at 50% of after-tax pay. The ceiling rises to $1,811 a month. Orange: fewer than half the rentals are within reach. Blue: half or more.*
 
 Or, you could look a few counties away in Santa Cruz County. You may make just $45,000 per year there (pre-tax), but rental units are far cheaper. At your desired 30% of post-tax income level, 61% of the units there are in reach.
 
-![County panel for Santa Cruz County, Arizona, 2020-2024, on a $45,000 income: $7,701 in income and payroll taxes, $37,299 after taxes, a rent ceiling of $932 a month, and 61% of rentals priced within reach. A bar chart of rentals by monthly rent shows most bars to the left of the ceiling line.](images/05-santa-cruz-45k.png)
-*Santa Cruz County, Arizona, on $45,000: a $932 monthly ceiling.*
+#### Santa Cruz County, Arizona, on a $45,000 income
+
+![Table and bar chart for Santa Cruz County, Arizona, 2020-2024, on a $45,000 income: $7,701 in income and payroll taxes, $37,299 after taxes, a rent ceiling of $932 a month, and 61% of rentals priced within reach. In the bar chart of rentals by monthly rent, most bars are blue and to the left of the ceiling line.](images/v2/05-santa-cruz-45k.png)
+*Santa Cruz County, Arizona, on $45,000: a $932 monthly ceiling. 58% of rentals are in rent groups fully under the ceiling, and 68% counting the group the ceiling falls in. 61% is our estimate between them.*
 
 ::: blurb What this does not tell you
 The teacher's search would be harder than the map suggests in some ways, and the tool leaves some things out.

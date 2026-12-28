@@ -1,0 +1,11 @@
+{
+  "title": "Maricopa County: more rentals, fewer within reach",
+  "caption": "Change in rentals paying cash rent, 2005-2009 to 2020-2024. All rentals went from 421,579 to 583,955. Those within reach of a $53,000 income, held in 2024 dollars, went from 121,440 to 82,056.",
+  "source": "U.S. Census Bureau, American Community Survey 5-year estimates; NBER TAXSIM; Social Security Administration",
+  "source_ids": [],
+  "alt": "Two columns for Maricopa County, 2005-2009 to 2020-2024. All rentals, in gray, rose by 162,376, or 39%, from 421,579 to 583,955. Rentals priced within reach of a $53,000 income, in blue, held in 2024 dollars, fell by 39,384, or 32%, from 121,440 to 82,056.",
+  "width": "column",
+  "data_through": "2024-12-31",
+  "cadence": "5-year periods",
+  "method_link": "https://github.com/Data4ThePeople/AffordableHousing/blob/main/DATASETS.md"
+}

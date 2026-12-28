@@ -1,0 +1,11 @@
+{
+  "title": "Arizona rentals within reach on a $53,000 income",
+  "caption": "One bubble per county, sized by its rentals, at 30% of after-tax income for a single person. Maricopa County is outlined. Orange: fewer than half the rentals are within reach. Blue: half or more.",
+  "source": "U.S. Census Bureau, American Community Survey 5-year estimates; NBER TAXSIM; Social Security Administration",
+  "source_ids": [],
+  "alt": "Map of Arizona counties as bubbles sized by number of rentals and colored by the share a $53,000 income can afford in 2020-2024 at 30% of after-tax income. Maricopa County, outlined, is the largest bubble and is dark orange, meaning under 30% within reach. Pima County is a lighter orange, 30% to 40%. Smaller counties range from dark orange to dark blue.",
+  "width": "wide",
+  "data_through": "2024-12-31",
+  "cadence": "5-year periods",
+  "method_link": "https://github.com/Data4ThePeople/AffordableHousing/blob/main/DATASETS.md"
+}

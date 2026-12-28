@@ -1,0 +1,11 @@
+{
+  "title": "Arizona: the same income, spending 50% on rent",
+  "caption": "$53,000 income at 50% of after-tax pay, 2020-2024. One bubble per county, sized by its rentals. Orange: fewer than half the rentals are within reach. Blue: half or more.",
+  "source": "U.S. Census Bureau, American Community Survey 5-year estimates; NBER TAXSIM; Social Security Administration",
+  "source_ids": [],
+  "alt": "The same map of Arizona counties with the share of income for rent raised to 50%. Maricopa County’s bubble changes from dark orange to light blue, meaning between 50% and 65% of rentals are within reach, and most other Arizona counties turn a darker blue.",
+  "width": "wide",
+  "data_through": "2024-12-31",
+  "cadence": "5-year periods",
+  "method_link": "https://github.com/Data4ThePeople/AffordableHousing/blob/main/DATASETS.md"
+}

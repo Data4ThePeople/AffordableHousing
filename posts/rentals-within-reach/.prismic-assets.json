@@ -40,5 +40,47 @@
     "height": 1080,
     "url": "https://images.prismic.io/data4thepeople/vXsnibE2UwWWDkto_rentals-within-reach-hero-1680x1080.png?auto=format,compress",
     "stamp": "707371:1791419862"
+  },
+  "images/v2/01-arizona-map-53k.png": {
+    "id": "uzs60XBjdKzNy3O-",
+    "width": 1600,
+    "height": 1160,
+    "url": "https://images.prismic.io/data4thepeople/uzs60XBjdKzNy3O-_01-arizona-map-53k.png?auto=format,compress",
+    "stamp": "271639:1798484747"
+  },
+  "images/v2/02-maricopa-rents-by-price.png": {
+    "id": "0i1duhaAIHyDCm1P",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/0i1duhaAIHyDCm1P_02-maricopa-rents-by-price.png?auto=format,compress",
+    "stamp": "42260:1798484747"
+  },
+  "images/v2/03-maricopa-change-in-rentals.png": {
+    "id": "tLzxcWlBnxB-yZYW",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/tLzxcWlBnxB-yZYW_03-maricopa-change-in-rentals.png?auto=format,compress",
+    "stamp": "46356:1798484747"
+  },
+  "images/v2/04-arizona-map-53k-at-50-percent.png": {
+    "id": "BvppwgRD6LhNvdBE",
+    "width": 1600,
+    "height": 1160,
+    "url": "https://images.prismic.io/data4thepeople/BvppwgRD6LhNvdBE_04-arizona-map-53k-at-50-percent.png?auto=format,compress",
+    "stamp": "270919:1798484747"
+  },
+  "images/v2/05-santa-cruz-45k.png": {
+    "id": "zJVcUzmUVV533VBL",
+    "width": 1600,
+    "height": 1500,
+    "url": "https://images.prismic.io/data4thepeople/zJVcUzmUVV533VBL_05-santa-cruz-45k.png?auto=format,compress",
+    "stamp": "144187:1798484747"
+  },
+  "images/v2/rentals-within-reach-hero-1680x1080.png": {
+    "id": "8mZdd4LxAt7QXW4K",
+    "width": 1680,
+    "height": 1080,
+    "url": "https://images.prismic.io/data4thepeople/8mZdd4LxAt7QXW4K_rentals-within-reach-hero-1680x1080.png?auto=format,compress",
+    "stamp": "334240:1798484749"
   }
 }

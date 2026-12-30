@@ -46,6 +46,8 @@ Based on these two findings, and a whole lot more, I titled the post “Squeezed
 
 ## From national data to local data
 
+::: spacer 5px
+
 But that was way back on February 19, 2026 – the days before we discovered how to leverage AI to assist with our data journalism process. And so, I was stuck analyzing national data, which as I have said over and again, no one person actually experiences.
 
 We can analyze national data to understand America.
@@ -55,6 +57,8 @@ But we must move to analyzing local data to understand Americans.
 I want to understand Americans, not America. And as we show you five days a week, we now have the tools to do this.
 
 ## Meet Rentals Within Reach
+
+::: spacer 5px
 
 That said, please meet the newest member of our visualization team – D4TP’s Rentals Within Reach visualization. It starts by asking one question – if your family earned the median renter’s household income and wanted to pay no more than 30% of your after-tax income on rent (a stricter take on the usual 30% rule of thumb), how many units in your county could you afford? The map shows you this. And all the red? Those are the counties where fewer than 40% of the total rental units in your county were in your price range.
 
@@ -66,6 +70,8 @@ The map uses the Census Bureau’s American Community Survey 5-year estimates of
 
 ## How to use it
 
+::: spacer 5px
+
 That’s just the default view. But this visualization is loaded with different bells and whistles that can help you explore this topic and really get a sense for how difficult it is to find an affordable rental across America.
 
 Feel free to head over to [GitHub](https://github.com/Data4ThePeople/AffordableHousing) for step-by-step written instructions on how to use this new visualization. You’ll find the detailed methodology there too. But to save words today, we’ve created a one-minute tutorial video. We strongly encourage you to watch this to get a feel for everything this viz can do.
@@ -75,6 +81,8 @@ Feel free to head over to [GitHub](https://github.com/Data4ThePeople/AffordableH
 ::: spacer 40px
 
 ## A thought experiment: An entry-level teacher looking for a place to live
+
+::: spacer 5px
 
 There are so many stories we want to tell from this visualization. And we will tell many of them over time. But for now, we will just present a single thought experiment. This one comes from the mind of Data 4 The People founding data architect, Amanda Sinton, who, before she became a data scientist, was an elementary school teacher.
 
@@ -131,6 +139,8 @@ The full list of limits, and the method, is on [GitHub](https://github.com/Data4
 
 ## Try it yourself
 
+::: spacer 5px
+
 This is how we understand Americans. We create the story and the tool to understand their lives, and then see how it plays out. Are we missing elements of the story? Of course we are. These tools are not perfect. The only way to get to perfect is to actually live that other person’s life. But we can at least gain an appreciation for what they must have to go through using the data.
 
 So, take this tool for a spin and go learn about Americans who you have never met. We are going to come back to this tool many times in the coming months. We have identified several amazing stories, and will get to them all in due time. But we’d love to see what you find first. Let us know if you come across a good story that opens your eyes to someone else’s lived experience and we may just publish it (with credit to you of course!).
@@ -138,6 +148,8 @@ So, take this tool for a spin and go learn about Americans who you have never me
 ::: divider
 
 ## Common questions
+
+::: spacer 5px
 
 ### What does "within reach" mean?
 
